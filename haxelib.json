@@ -1,0 +1,12 @@
+{
+	"name": "linc_squirrel",
+	"url" : "https://github.com/Sonamaker1/linc_squirrel/",
+	"license": "MIT",
+	"tags": ["cpp"],
+	"description": "native bindings for Squirrel.",
+	"version": "0.3.2",
+	"classPath": "squirrel/",
+	"releasenote": "",
+	"contributors": ["Sonamaker1", "AndreiRudenko", "Sven Bergström", "snõwkit contributors"],
+	"dependencies": {}
+}
