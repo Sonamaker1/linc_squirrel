@@ -25,7 +25,7 @@ namespace linc {
 
         SQInteger getinteger(HSQUIRRELVM vm, SQInteger sv){
             SQInteger ret;
-            sq_getinteger(vm, sv::UInt64 inVal, &ret);
+            sq_getinteger(vm, sv, &ret);
             return ret;
         }
 
