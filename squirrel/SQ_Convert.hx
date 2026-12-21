@@ -62,7 +62,7 @@ class SQ_Convert{
         }
     }
 
-    public static inline function sq_value_to_haxe(vm:HSQUIRRELVM, sv:Int) {
+    public static function sq_value_to_haxe(vm:HSQUIRRELVM, sv:Int) {
         // trace("sq_value_to_haxe\n");
 
         var hv:Dynamic;
@@ -198,7 +198,7 @@ class SQ_Convert{
 }
 
 // Anon_obj from hxcpp
-@:include('hxcpp.h')
+//!!! @:include('hxcpp.h')
 @:native('hx::Anon')
 extern class Anon {
 

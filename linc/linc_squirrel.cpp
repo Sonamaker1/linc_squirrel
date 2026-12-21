@@ -1,4 +1,4 @@
-#include <hxcpp.h>
+//!!! #include <hxcpp.h>
 
 #include "./linc_squirrel.h"
 #include <string>
@@ -25,7 +25,7 @@ namespace linc {
 
         SQInteger getinteger(HSQUIRRELVM vm, SQInteger sv){
             SQInteger ret;
-            sq_getinteger(vm, sv, &ret);
+            sq_getinteger(vm, sv::UInt64 inVal, &ret);
             return ret;
         }
 

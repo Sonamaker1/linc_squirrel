@@ -3,19 +3,29 @@
 
 #define SQUSEDOUBLE
 
-#include <hxcpp.h>
+//!!! #include <hxcpp.h>
 
 #include <stdarg.h> 
 #include <stdio.h> 
 
-#include "..\lib\SQUIRREL3\include\squirrel.h"
-#include "..\lib\SQUIRREL3\include\sqstdio.h"
-#include "..\lib\SQUIRREL3\include\sqstdblob.h"
-#include "..\lib\SQUIRREL3\include\sqstdmath.h"
-#include "..\lib\SQUIRREL3\include\sqstdsystem.h"
-#include "..\lib\SQUIRREL3\include\sqstdstring.h"
-#include "..\lib\SQUIRREL3\include\sqstdaux.h"
+#if defined(_WIN32)
+    #include "..\lib\SQUIRREL3\include\squirrel.h"
+    #include "..\lib\SQUIRREL3\include\sqstdio.h"
+    #include "..\lib\SQUIRREL3\include\sqstdblob.h"
+    #include "..\lib\SQUIRREL3\include\sqstdmath.h"
+    #include "..\lib\SQUIRREL3\include\sqstdsystem.h"
+    #include "..\lib\SQUIRREL3\include\sqstdstring.h"
+    #include "..\lib\SQUIRREL3\include\sqstdaux.h"
 
+#else
+    #include "../lib/SQUIRREL3/include/squirrel.h"
+    #include "../lib/SQUIRREL3/include/sqstdio.h"
+    #include "../lib/SQUIRREL3/include/sqstdblob.h"
+    #include "../lib/SQUIRREL3/include/sqstdmath.h"
+    #include "../lib/SQUIRREL3/include/sqstdsystem.h"
+    #include "../lib/SQUIRREL3/include/sqstdstring.h"
+    #include "../lib/SQUIRREL3/include/sqstdaux.h"
+#endif
 namespace linc {
     typedef ::cpp::Function < int(::cpp::Pointer<SQVM>, ::String) > SqCallbackFN;
     typedef ::cpp::Function < int(String) > HxPrintFN;
